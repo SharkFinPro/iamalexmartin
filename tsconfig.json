@@ -1,21 +1,20 @@
 {
   "compilerOptions": {
-    "baseUrl": "src",
     "paths": {
       "@/app/*": [
-        "app/*"
+        "./src/app/*"
       ],
       "@/components/*": [
-        "components/*"
+        "./src/components/*"
       ],
       "@/lib/*": [
-        "lib/*"
+        "./src/lib/*"
       ],
       "@/styles/*": [
-        "styles/*"
+        "./src/styles/*"
       ],
       "@/utils/*": [
-        "utils/*"
+        "./src/utils/*"
       ]
     },
     "lib": [
