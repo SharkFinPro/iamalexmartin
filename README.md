@@ -9,7 +9,7 @@ It will highlight my projects and skills, offering a detailed view of my work an
 
 Before building the project, ensure you have the following dependencies installed:
 
-1. **Node.js** (version 18 or higher)
+1. **Node.js** (version 26)
 2. **npm** (comes with Node.js)
 3. **Git** (for cloning the repository)
 
